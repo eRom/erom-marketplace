@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Skills, MCP, workflows, hooks and productivity tools",
-    "version": "0.38.7"
+    "version": "0.39.0"
   },
   "plugins": [
     {
@@ -175,6 +175,18 @@
       },
       "description": "Le cycle de vie d'une session d'agent Claude Code. La skill session-whoami rend la carte d'identité de la session courante (nom, session ID, PID, session claude.ai, socket, lanceur, branche, transcript, scratchpad). La skill session-profile active ou coupe des plugins pour un seul répertoire via settings.local.json, par profils prédéfinis, avec le LSP du langage détecté. La skill session-handoff condense la conversation en document de passation (mission, décisions, impasses, pièges, première action) et notifie la session cible. La skill session-retro mène la rétrospective d'un chantier : digest des transcripts, lecteurs parallèles via l'agent retro-reader livré par le plugin (aussi utilisé par harness-review), rapport dans _memory_/retros/ et écritures validées une à une. La skill session-end cartographie la connaissance projet dans _memory_/ et commite ces seuls fichiers.",
       "version": "0.2.4",
+      "strict": true
+    },
+    {
+      "name": "image-maker",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/eRom/image-generation-mcp.git",
+        "path": "plugin",
+        "ref": "main"
+      },
+      "description": "Génère et retouche des images avec sept modèles d'OpenRouter, une seule clé, fichiers enregistrés en pleine taille sur l'ordinateur. La skill image-artist cadre la demande, choisit le modèle, écrit le prompt qu'il attend, puis critique le résultat avant de le livrer.",
+      "version": "0.1.0",
       "strict": true
     }
   ]

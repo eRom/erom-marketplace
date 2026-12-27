@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Skills, MCP, workflows, hooks and productivity tools",
-    "version": "0.40.0"
+    "version": "0.41.0"
   },
   "plugins": [
     {
@@ -186,7 +186,7 @@
         "ref": "main"
       },
       "description": "Génère et retouche des images avec sept modèles d'OpenRouter, une seule clé, fichiers enregistrés en pleine taille sur l'ordinateur. La skill image-artist cadre la demande, choisit le modèle, écrit le prompt qu'il attend, puis critique le résultat avant de le livrer.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": true
     }
   ]

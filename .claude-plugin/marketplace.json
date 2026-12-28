@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Skills, MCP, workflows, hooks and productivity tools",
-    "version": "0.42.0"
+    "version": "0.42.1"
   },
   "plugins": [
     {
@@ -192,12 +192,13 @@
     {
       "name": "video-maker",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/eRom/video-generation-plugin.git",
+        "path": "plugin",
         "ref": "main"
       },
       "description": "Génère, retouche et prolonge des vidéos avec cinq modèles d'OpenRouter, une seule clé, fichiers enregistrés sur l'ordinateur. La skill video-artist cadre la demande, choisit le mode et le modèle, écrit le prompt qu'il attend, puis critique le résultat avant de le livrer.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "strict": true
     }
   ]

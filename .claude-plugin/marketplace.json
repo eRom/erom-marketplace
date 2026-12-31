@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Skills, MCP, workflows, hooks and productivity tools",
-    "version": "0.42.1"
+    "version": "0.43.0"
   },
   "plugins": [
     {
@@ -125,8 +125,8 @@
         "path": "plugin",
         "ref": "main"
       },
-      "description": "Des yeux pour Claude, en deux skills. gate-vision : gate design avant de montrer un rendu UI, un juge vision externe (Gemini via Antigravity CLI) évalue une ou plusieurs captures étiquetées par état (repos, survol, focus, après clic) contre la grille du profil actif, DS eRom (application dark natif macOS, perso dark-first, institut papier/encre) ou guidelines Apple (app native Mac, iPhone ou iPad), et rend un verdict PASS/FAIL sur 10 critères binaires ancré sur ce qui est vu. glimpse-vision : fait regarder une vidéo (test e2e Playwright, enregistrement macOS) ou une image par elorian/glimpse via OpenRouter et rend un rapport Markdown horodaté, chronologie, texte à l'écran et anomalies visuelles. Prérequis : agy pour le gate, bun et OPENROUTER_API_KEY pour glimpse.",
-      "version": "0.4.0",
+      "description": "Des yeux pour Claude, en deux skills. gate-vision : gate design avant de montrer un rendu UI, un juge vision externe (Gemini via Antigravity CLI) évalue une ou plusieurs captures étiquetées par état (repos, survol, focus, après clic) contre la grille du profil actif, DS eRom (application dark natif macOS, perso dark-first, institut papier/encre), guidelines Apple (app native Mac, iPhone ou iPad) ou Microsoft (app native Windows), et rend un verdict PASS/FAIL sur 10 critères binaires ancré sur ce qui est vu. glimpse-vision : fait regarder une vidéo (test e2e Playwright, enregistrement macOS) ou une image par elorian/glimpse via OpenRouter et rend un rapport Markdown horodaté, chronologie, texte à l'écran et anomalies visuelles. Prérequis : agy pour le gate, bun et OPENROUTER_API_KEY pour glimpse.",
+      "version": "0.5.0",
       "strict": true
     },
     {
